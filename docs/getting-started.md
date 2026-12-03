@@ -24,13 +24,13 @@ Install and configure the companion software for your eye tracking device:
 - **EyeLogic software** for EyeLogic devices
 - **ASEE platform** for ASEE devices
 
-### 3. Develex Bridge (Required for Hardware Trackers)
+### 3. DeveLex Bridge (Required for Hardware Trackers)
 
-For hardware eye trackers, you need the Develex Bridge application running on your system:
+For hardware eye trackers, you need the DeveLex Bridge application running on your system:
 
 **Download**: Get the latest version from the [releases page](https://develex-docs-197fe5.gitlab-pages.ics.muni.cz/bridge/releases).
 
-**Installation**: The Develex Bridge is a standalone application that you download and run directly. It does not require npm installation.
+**Installation**: The DeveLex Bridge is a standalone application that you download and run directly. It does not require npm installation.
 
 **Starting the Bridge**:
 1. Download and extract the bridge application
@@ -67,7 +67,7 @@ npm install develex-js-sdk
 
 ```
 ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
-│   Eye Tracker   │ -> │  Develex Bridge  │ -> │  DevelexCore    │
+│   Eye Tracker   │ -> │  DeveLex Bridge  │ -> │  DevelexCore    │
 │   Hardware      │    │  (WebSocket Server)│  │  SDK            │
 └─────────────────┘    └──────────────────┘    └─────────────────┘
                                                              │
@@ -104,7 +104,7 @@ const gazeManager = new GazeManager();
 Select your eye tracker type and create the input configuration:
 
 ```javascript
-// For hardware eye trackers (requires the Develex Bridge to be running)
+// For hardware eye trackers (requires the DeveLex Bridge to be running)
 const gazepointConfig = {
     tracker: 'gazepoint',
     uri: 'ws://localhost:4242',  // WebSocket URI for the Bridge server
@@ -367,7 +367,7 @@ gazeManager.removeAllListeners();
 
 ### Common Issues
 
-**Connection fails**: Ensure that your eye tracker software is running and that the Develex Bridge application is started (for hardware trackers). Also check that the bridge WebSocket server is accessible at the correct URI.
+**Connection fails**: Ensure that your eye tracker software is running and that the DeveLex Bridge application is started (for hardware trackers). Also check that the bridge WebSocket server is accessible at the correct URI.
 
 **Bridge not found**: Verify that you have downloaded the correct bridge version from the [releases page](https://develex-docs-197fe5.gitlab-pages.ics.muni.cz/bridge/releases). Note that the bridge is only required for hardware trackers - the dummy tracker works without it.
 

@@ -1,6 +1,12 @@
 {
 	"name": "develex-js-sdk",
 	"version": "0.3.12",
+	"description": "Eye tracking and gaze interaction SDK for the web, part of DeveLex by LICS.",
+	"homepage": "https://github.com/DevelexGroup/DevelexCore#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/DevelexGroup/DevelexCore.git"
+	},
 	"publishConfig": {
 		"access": "public"
 	},

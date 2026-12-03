@@ -6,16 +6,16 @@
 </script>
 
 <svelte:head>
-	<title>Develex Test Controls</title>
-	<meta name="description" content="Test your eye-tracker with the Develex framework">
+	<title>DeveLex test controls</title>
+	<meta name="description" content="Test your eye tracker with the DeveLex framework">
 </svelte:head>
 
 <main>
     <header class="flex flex-row items-center justify-center">
-        <img src={asset(`/favicon.png`)} alt="develex-core" width="80" height="80" />
+        <img src={asset(`/develex-symbol.svg`)} alt="DeveLex" width="80" height="80" />
 		<div>
-			<h1>Develex Test Controls</h1>
-			<h2>Test your eye-tracker with the Develex framework</h2>
+			<h1>DeveLex test controls</h1>
+			<h2>Test your eye tracker with the DeveLex framework</h2>
 		</div>
 	</header>
 	<ControlConfigureGazeInput />

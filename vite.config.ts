@@ -43,18 +43,16 @@ export default defineConfig(({ command, mode }) => {
       VitePWA({
         registerType: 'autoUpdate',
         manifest: {
-          name: 'Develex Test Controls',
-          short_name: 'Develex Test',
+          name: 'DeveLex test controls',
+          short_name: 'DeveLex',
           description: 'Eye tracking integration and gaze-based interactions for web applications',
-          theme_color: '#007bff',
+          theme_color: '#0f8246',
           background_color: '#ffffff',
           display: 'standalone',
           icons: [
-            {
-              src: 'favicon.png',
-              sizes: '500x500',
-              type: 'image/png'
-            }
+            { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },
+            { src: 'icon-512.png', sizes: '512x512', type: 'image/png' },
+            { src: 'icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
           ],
           categories: ['productivity', 'utilities'],
           orientation: 'any'

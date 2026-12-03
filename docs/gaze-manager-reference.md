@@ -6,7 +6,7 @@ The `GazeManager` class is the main component of DevelexCore that provides an AP
 
 The GazeManager serves as the primary interface for integrating eye tracking capabilities into web applications. It provides an API that handles:
 
-- **Hardware Integration**: Connection to multiple eye tracking devices through the Develex Bridge
+- **Hardware Integration**: Connection to multiple eye tracking devices through the DeveLex Bridge
 - **Performance Optimisation**: Efficient data processing using Web Workers and optimised algorithms
 - **Coordinate Management**: Precise mapping of screen coordinates to DOM elements through calibration
 - **Interaction Framework**: Complete detection system for fixation, saccade, dwell, validation, and intersection events
@@ -47,10 +47,10 @@ A mapping of interaction types to their respective interaction objects:
 ### Input Management
 
 #### `createInput(input: GazeInputConfig): void`
-Configures the gaze input with the specified configuration. For hardware trackers, this creates a Web Worker that handles WebSocket communication with the Develex Bridge.
+Configures the gaze input with the specified configuration. For hardware trackers, this creates a Web Worker that handles WebSocket communication with the DeveLex Bridge.
 
 ```typescript
-// Hardware tracker (requires the Develex Bridge to be running)
+// Hardware tracker (requires the DeveLex Bridge to be running)
 gazeManager.createInput({
     tracker: 'gazepoint',
     uri: 'ws://localhost:4242',  // WebSocket URI for the Bridge server
@@ -70,7 +70,7 @@ gazeManager.createInput({
 
 **How it works:**
 - **Hardware Trackers**: Creates a `GazeInputBridge` instance that spawns a Web Worker
-- **Web Worker**: Establishes WebSocket connection to the Develex Bridge (C# server application)
+- **Web Worker**: Establishes WebSocket connection to the DeveLex Bridge (C# server application)
 - **Bridge Server**: Manages eye tracker hardware (GazePoint TCP, EyeLogic/ASEE native APIs)
 - **Data Processing**: Raw gaze data is processed in the worker thread for performance
 - **Coordinate Translation**: Window calibration is applied in the worker before sending to main thread
@@ -403,7 +403,7 @@ type GazeManagerRegistration = {
 
 ## Complete Example
 
-### Hardware Tracker with Develex Bridge
+### Hardware Tracker with DeveLex Bridge
 
 ```typescript
 import { GazeManager } from 'develex-js-sdk';
@@ -411,7 +411,7 @@ import { GazeManager } from 'develex-js-sdk';
 // Create manager
 const gazeManager = new GazeManager();
 
-// Configure hardware tracker (requires Develex Bridge running)
+// Configure hardware tracker (requires DeveLex Bridge running)
 gazeManager.createInput({
     tracker: 'gazepoint',
     uri: 'ws://localhost:4242',  // Bridge WebSocket server

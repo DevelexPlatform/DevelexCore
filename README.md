@@ -1,6 +1,11 @@
-# DevelexCore
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/brand/develex-lockup-by-lics-inverse.svg">
+  <img src=".github/brand/develex-lockup-by-lics.svg" alt="DeveLex by LICS" height="48">
+</picture>
 
-A TypeScript/JavaScript SDK for integrating eye tracking and gaze-based interactions into web applications. It is part of the develex ecosystem and focuses on gaze data processing for dyslexia interventions and gaze based interactions in web applications.
+# DeveLex Core
+
+A TypeScript/JavaScript SDK for integrating eye tracking and gaze-based interactions into web applications. It is part of the DeveLex ecosystem and focuses on gaze data processing for dyslexia interventions and gaze based interactions in web applications.
 
 ## Quick Start
 
@@ -124,7 +129,7 @@ npm publish
 
 ## License
 
-This project is part of the develex ecosystem. See the main develex repository for licensing information.
+This project is part of the DeveLex ecosystem. See the main DeveLex repository for licensing information.
 
 ## Related Projects
 
